@@ -43,7 +43,7 @@ const Hero = () => {
             variant="btn_green"
             title="Coming Soon On Sociothon"
           />
-          <a href="https://www.youtube.com/watch?v=TdwJQVLLXU0" target="_blank" className="flex items-center justify-center">
+          <a href="https://youtu.be/j4Tz1bT5CEM" target="_blank" className="flex items-center justify-center">
             <Button
               type="button"
               variant="btn_white_text"
